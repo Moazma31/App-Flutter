@@ -1,2 +1,3 @@
 # App-Flutter
 Flutter
+**Career Pipeline** is a Flutter-based career management application designed to help students and recruiters connect through internship opportunities. Students can upload their CVs, analyze resumes using ATS scoring, identify their skills, find suitable internships, and apply for opportunities. Recruiters can post internships, manage applications, review candidates, and track recruitment activities. The application uses Firebase for online services and a local database for offline data storage, providing a convenient and efficient platform for career development and internship management.
